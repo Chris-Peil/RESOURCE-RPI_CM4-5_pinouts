@@ -1,0 +1,5 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "CM4IO")(type "KiCad")(uri "C:/Users/chris/Documents/Github/rpi-cm4-cm5-pinout/CM4IO.kicad_sym")(options "")(descr ""))
+  (lib (name "CM5IO")(type "KiCad")(uri "C:/Users/chris/Documents/Github/rpi-cm4-cm5-pinout/CM5IO.kicad_sym")(options "")(descr ""))
+)
